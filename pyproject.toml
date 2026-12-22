@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clump-analysis"
+version = "1.0"
+description = "Physical properties of dense gas clumps in 3D simulations"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "pandas"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+example = ["matplotlib", "notebook"]
+
+[tool.setuptools]
+packages = ["clump_analysis"]
